@@ -2,7 +2,7 @@
 
 ## Interaktive Quiz-Anwendung im Stil von *„Wer wird Millionär?“*
 
-![Projekt Vorschau](./screenshot.png)
+![Projekt Vorschau](https://github.com/ramazanozguven/22_React-Millionaire-Quiz-App/blob/6bcdecbe45a6106d1b4cfa87846068e5a9e85190/Screenshot%20des%20Projekts.png)
 
 ## Beschreibung
 
